@@ -1,4 +1,4 @@
-# Command Flags and Options
+# 1 Command Flags and Options
 
 Flags modify how a command behaves or displays information.
 
@@ -19,9 +19,32 @@ Both show hidden files.
 
 **Note:** macOS (BSD) and Linux (GNU) commands may support different options.
 
-## Practical Exercise
+## 2 Practical Exercise
 ```bash
 ls
 ls -l
 ls -a
 ls -lah
+
+
+# Environment Variables
+
+Environment variables store information used by the shell and programs.
+
+## Common Variables
+
+| Variable | Purpose |
+|---|---|
+| `$HOME` | Home directory |
+| `$USER` | Current username |
+| `$SHELL` | Current shell |
+| `$PATH` | Directories searched for commands |
+
+## Useful Commands
+
+```bash
+echo $HOME
+echo $USER
+echo $SHELL
+echo $PATH
+echo $PATH | tr ':' '\n'
